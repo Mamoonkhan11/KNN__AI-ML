@@ -1,0 +1,24 @@
+1. How does the KNN algorithm work?
+It classifies a new sample based on the majority class of its K nearest neighbors using a distance metric (like Euclidean distance).
+
+2. How do you choose the right K?
+Use cross-validation — small K may overfit, large K may underfit. Typically, odd K values are used to avoid ties.
+
+3. Why is normalization important in KNN?
+Because KNN relies on distance — unscaled features can dominate, leading to biased results.
+
+4. What is the time complexity of KNN?
+O(n×d)O(n \times d)O(n×d) per prediction, where n is the number of training samples and d is the number of features.
+
+5. What are pros and cons of KNN?
+ Simple, easy to implement.
+ Slow for large datasets, sensitive to noise, requires scaling.
+
+6. Is KNN sensitive to noise?
+Yes — noisy or mislabeled data can easily affect predictions since classification depends on nearby points.
+
+7. How does KNN handle multi-class problems?
+Naturally supports multi-class classification using majority voting among K neighbors.
+
+8. What’s the role of distance metrics in KNN?
+They define how “closeness” between points is measured — e.g., Euclidean, Manhattan, or Minkowski distances affect classification results.
